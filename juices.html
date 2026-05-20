@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Juices | Refuah Juice</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-shell">
+            <a class="brand" href="index.html" aria-label="Refuah Juice home">
+                <img src="assets/images/icon.jpeg" alt="Refuah Juice logo" class="brand-mark">
+                <span class="brand-copy"><strong>Refuah</strong><span>JUICE</span></span>
+            </a>
+            <nav class="nav-links" data-nav-links>
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="juices.html" class="active">Our Juices</a>
+                <a href="benefits.html">Benefits</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html">Contact Us</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="btn btn-primary" type="button" onclick="openWhatsApp('General Inquiry')">Order Now <i class="fa-solid fa-cart-shopping"></i></button>
+                <button class="menu-toggle" type="button" data-nav-toggle aria-expanded="false" aria-label="Open menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container page-hero-grid">
+                <div class="page-hero-copy" data-reveal>
+                    <span class="eyebrow">The menu</span>
+                    <h1>Clean blends, strong flavor, and easy ordering</h1>
+                    <p>Choose from wellness blends, mood-based favorites, and sizes that fit your day. Every card below works as both a visual menu and a fast order path.</p>
+                    <div class="hero-actions">
+                        <button class="btn btn-primary" type="button" onclick="openWhatsApp('General Inquiry')">Order a Blend</button>
+                        <a class="btn btn-secondary" href="contact.html">Ask About Delivery</a>
+                    </div>
+                </div>
+                <div class="page-hero-art" data-reveal>
+                    <img src="assets/images/fruitjuice.jpeg" alt="Fresh juice with fruit arranged around it">
+                    <img src="assets/images/thegoodjuice.jpeg" alt="Bottled green juice among vegetables">
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container" data-reveal>
+                <div class="section-heading">
+                    <span class="eyebrow">Best sellers</span>
+                    <h2 class="section-title">Juices that are easy to understand and easy to love</h2>
+                    <p class="section-lead">The cards are laid out for quick scanning, and every one includes a direct order button for mobile shoppers.</p>
+                </div>
+                <div class="menu-grid">
+                    <article class="menu-card">
+                        <img class="menu-card-media" src="assets/images/juicefruit.jpeg" alt="Fresh fruit drinks on display">
+                        <div class="menu-card-body">
+                            <span class="badge">Best Seller</span>
+                            <h3>Focus Juice</h3>
+                            <p>Apple, ginger, lemon, pineapple.</p>
+                            <p class="card-meta">Sharp, refreshing, and ideal for a clean start.</p>
+                            <button class="btn btn-primary" type="button" onclick="openWhatsApp('Focus Juice')">Order Now</button>
+                        </div>
+                    </article>
+                    <article class="menu-card">
+                        <img class="menu-card-media" src="assets/images/greenjuice.jpeg" alt="Green juice glasses with strong color">
+                        <div class="menu-card-body">
+                            <h3>Immunity Booster</h3>
+                            <p>Orange, ginger, turmeric, lemon.</p>
+                            <p class="card-meta">Bright, warming, and built for a stronger feel.</p>
+                            <button class="btn btn-primary" type="button" onclick="openWhatsApp('Immunity Booster')">Order Now</button>
+                        </div>
+                    </article>
+                    <article class="menu-card">
+                        <img class="menu-card-media" src="assets/images/thegoodjuice.jpeg" alt="Green bottled juice with fresh vegetables">
+                        <div class="menu-card-body">
+                            <h3>Detox Green</h3>
+                            <p>Cucumber, apple, kale, lemon, ginger.</p>
+                            <p class="card-meta">A clean, smooth blend with a crisp finish.</p>
+                            <button class="btn btn-primary" type="button" onclick="openWhatsApp('Detox Green')">Order Now</button>
+                        </div>
+                    </article>
+                    <article class="menu-card">
+                        <img class="menu-card-media" src="assets/images/fruitjuice.jpeg" alt="Colorful fruit juices and produce">
+                        <div class="menu-card-body">
+                            <h3>Energy Shot</h3>
+                            <p>Beetroot, carrot, apple, ginger.</p>
+                            <p class="card-meta">Rich color and a deeper, more vibrant taste.</p>
+                            <button class="btn btn-primary" type="button" onclick="openWhatsApp('Energy Shot')">Order Now</button>
+                        </div>
+                    </article>
+                    <article class="menu-card">
+                        <img class="menu-card-media" src="assets/images/samplejuice.jpeg" alt="Elegant juice glasses on a counter">
+                        <div class="menu-card-body">
+                            <h3>Breakfast Blend</h3>
+                            <p>Mango, banana, orange.</p>
+                            <p class="card-meta">Thick, filling, and smooth enough for mornings.</p>
+                            <button class="btn btn-primary" type="button" onclick="openWhatsApp('Breakfast Blend')">Order Now</button>
+                        </div>
+                    </article>
+                    <article class="menu-card">
+                        <img class="menu-card-media" src="assets/images/differentkind.jpeg" alt="Multiple juice glasses with fruit around them">
+                        <div class="menu-card-body">
+                            <h3>Kids Tropical Fun</h3>
+                            <p>Apple, mango, strawberry.</p>
+                            <p class="card-meta">Sweet, bright, and easy for the whole family.</p>
+                            <button class="btn btn-primary" type="button" onclick="openWhatsApp('Kids Tropical Fun')">Order Now</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section compact">
+            <div class="container" data-reveal>
+                <div class="section-heading">
+                    <span class="eyebrow">Sizes and pricing</span>
+                    <h2 class="section-title">Simple pricing that is easy to read on any screen</h2>
+                </div>
+                <div class="price-grid">
+                    <article class="price-card">
+                        <span class="tag">Small</span>
+                        <h3>300ml</h3>
+                        <strong>5,000 UGX</strong>
+                    </article>
+                    <article class="price-card">
+                        <span class="tag">Most Popular</span>
+                        <h3>500ml</h3>
+                        <strong>8,000 UGX</strong>
+                    </article>
+                    <article class="price-card">
+                        <span class="tag">Large</span>
+                        <h3>700ml</h3>
+                        <strong>12,000 UGX</strong>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container" data-reveal>
+                <div class="section-heading">
+                    <span class="eyebrow">More to try</span>
+                    <h2 class="section-title">A horizontal strip for quick browsing</h2>
+                </div>
+                <div class="scroll-shell">
+                    <div class="scroll-row">
+                        <article class="scroll-card">
+                            <img src="assets/images/juicefruit.jpeg" alt="Fresh fruit juices on a table">
+                            <div class="scroll-card-content"><strong>First sip favorite</strong><span>Clean fruit-forward flavor.</span></div>
+                        </article>
+                        <article class="scroll-card">
+                            <img src="assets/images/greenjuice.jpeg" alt="Bright green juices in glassware">
+                            <div class="scroll-card-content"><strong>Green refresh</strong><span>Light, earthy, and crisp.</span></div>
+                        </article>
+                        <article class="scroll-card">
+                            <img src="assets/images/samplejuice.jpeg" alt="Mixed juice glasses on display">
+                            <div class="scroll-card-content"><strong>Event-ready</strong><span>Looks great for gatherings.</span></div>
+                        </article>
+                        <article class="scroll-card">
+                            <img src="assets/images/differentkind.jpeg" alt="Colorful fruit juices with produce">
+                            <div class="scroll-card-content"><strong>Full-color mix</strong><span>Bold, bright, and fun.</span></div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-card" data-reveal>
+            <div class="footer-grid">
+                <div>
+                    <span class="eyebrow">Refuah Juice</span>
+                    <h2 class="section-title">Pick a blend, then message us in one tap</h2>
+                    <p>Every product card already connects you to WhatsApp so customers can move from browsing to ordering without friction.</p>
+                </div>
+                <div class="contact-actions">
+                    <button class="btn btn-primary" type="button" onclick="openWhatsApp('General Inquiry')">Order Now</button>
+                    <a class="btn btn-secondary" href="contact.html">Contact Us</a>
+                </div>
+            </div>
+            <div class="footer-note">
+                <span>&copy; <span data-year></span> Refuah Juice.</span>
+                <span>Healing in Every Sip.</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
